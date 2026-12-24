@@ -54,9 +54,9 @@ python -m pip install -r reqsNonPi.txt
 **Create a shortcut to start the RotorHazard server in Windows:**
 
 1.  Right click on the desktop and choose new shortcut
-2.  For the location of the item copy and paste this but change your {username}.
+2.  For the location of the item copy and paste this but change your RotorHazard folder name (if you changed it from my suggestions).
 ```
-C:\Windows\System32\cmd.exe /K "cd C:\Users\{username}\RotorHazard\ && python -m venv --system-site-packages .venv && .venv\Scripts\activate.bat && cd src\server && server.py
+C:\Windows\System32\cmd.exe /K "cd /d %USERPROFILE%\RotorHazard && .venv\Scripts\activate.bat && cd src\server && python server.py"
 ```
 3.  Click Next
 4.  Give your shortcut a name, maybe RotorHazard
@@ -65,14 +65,14 @@ Your shortcut should be created, but the icon will just be a black cmd box.  Let
 6.  Right Click on your shortcut and select properties
 7.  Click the button that says change icon
 8.  Click browse
-9.  Navigate to C:\Users\\{username}\RotorHazard\src\server\static\image\favicon.ico
+9.  Paste %USERPROFILE%\RotorHazard\src\server\static\image\favicon.ico into the file name box (or navigate to your RotorHazard folder -> src\server\static\image\favicon.ico)
 10.  Click OK
 
 **START the RotorHazard Server for the First Time**
 
 1.  Double click on the RotorHazard icon you just created.
 2.  The RotorHazard server will start, but your usb node isn't configured yet so the server will operate using simulated nodes.  In this mode the web-GUI interface maybe explored and tested.
-3.  Now we need to edit the config.json file that wasn't created until you ran the RotorHazard Server for the first time.
+~~3.  Now we need to edit the config.json file that wasn't created until you ran the RotorHazard Server for the first time.~~
 
 **To STOP the RotorHazard Server**
 
