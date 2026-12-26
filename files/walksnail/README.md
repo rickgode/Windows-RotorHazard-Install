@@ -32,3 +32,25 @@ And while you are in there you might as well update
 ```
 sudo apt update && sudo apt upgrade
 ```
+<h2>For RotorHazard 4.6 beta1</h2>
+
+You'll need to stop RotorHazard.  It may be stopped with a command like:
+```
+sudo systemctl stop rotorhazard
+```
+Change Directories
+```
+cd ~/RotorHazard/src/server
+```
+I renamed the frequencies.py by adding .old just in case I need to go back.
+```
+mv frequencies.py frequencies.py.old
+```
+Now I'll download the new frequencies.py from github change the folder to 4.2 or 4.3 for an older version (current beta version 4.6)
+```
+wget  https://raw.githubusercontent.com/rickgode/Windows-RotorHazard-Install/main/files/walksnail/4.6/frequencies.py
+```
+And while you are in there you might as well update
+```
+sudo apt update && sudo apt upgrade
+```
