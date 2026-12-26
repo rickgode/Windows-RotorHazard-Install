@@ -5,13 +5,9 @@ Before making any changes, any currently-running RotorHazard server should be st
 ```
 sudo systemctl stop rotorhazard
 ```
-Start at the Home Directory
-```
-cd
-```
 Change Directories
 ```
-cd RotorHazard/src/server/static/audio
+cd ~/RotorHazard/src/server/static/audio
 ```
 I renamed both the buzzer.mp3 and stage.mp3 by adding .old just in case I need to go back.
 ```
